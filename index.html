@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sheetla Techno Industries — Material Handling Equipment Manufacturer</title>
+<meta name="description" content="India's trusted manufacturer of platform trolleys, hand pallet trucks, storage racks and material handling equipment. Serving warehouses across India, UAE, USA and UK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#FFFFFF;
+  --surface:#F7F5F0;
+  --surface2:#EEE9E0;
+  --border:#DDD9D0;
+  --accent:#FF6B00;
+  --accent2:#FF9A3C;
+  --text:#1A1A18;
+  --muted:#777770;
+  --card:#FFFFFF;
+  --grad:linear-gradient(135deg,#FF6B00 0%,#FF9A3C 60%,#FFB347 100%);
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Barlow',sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,0.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-mark{width:36px;height:36px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:16px;color:#fff;letter-spacing:-0.5px}
+.logo-text{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1rem;letter-spacing:1px;text-transform:uppercase;line-height:1.2;color:var(--text)}
+.logo-text span{display:block;font-size:0.65rem;font-weight:400;color:var(--muted);letter-spacing:2px}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:0.88rem;letter-spacing:0.5px;text-transform:uppercase;transition:color .2s}
+.nav-links a:hover{color:var(--accent)}
+.nav-cta{background:var(--grad);color:#fff;padding:0.55rem 1.2rem;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:0.9rem;letter-spacing:1px;text-transform:uppercase;text-decoration:none;transition:opacity .2s;box-shadow:0 4px 14px rgba(255,107,0,0.25)}
+.nav-cta:hover{opacity:0.85}
+@media(max-width:768px){.nav-links{display:none}}
+
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:7rem 2rem 3rem;max-width:1200px;margin:0 auto;gap:4rem;position:relative}
+.hero::before{content:'STI';position:absolute;right:-2rem;top:50%;transform:translateY(-50%);font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(120px,18vw,220px);color:rgba(255,107,0,0.06);line-height:1;pointer-events:none;letter-spacing:-5px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,107,0,0.3);background:rgba(255,107,0,0.06);color:var(--accent);padding:0.35rem 0.9rem;font-size:0.75rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.5rem;border-radius:2px}
+.hero-badge::before{content:'';width:6px;height:6px;background:var(--accent);border-radius:50%;animation:blink 1.5s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(3rem,6vw,5.5rem);font-weight:800;line-height:0.95;letter-spacing:-2px;text-transform:uppercase;margin-bottom:1.5rem}
+h1 .accent{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:block}
+.hero-sub{font-size:1rem;color:var(--muted);line-height:1.7;max-width:460px;margin-bottom:2.5rem;font-weight:300}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-primary{background:var(--grad);color:#fff;padding:0.9rem 2rem;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1rem;letter-spacing:1px;text-transform:uppercase;text-decoration:none;transition:all .2s;display:inline-block;box-shadow:0 6px 20px rgba(255,107,0,0.3)}
+.btn-primary:hover{opacity:0.88;transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--border);color:var(--text);padding:0.9rem 2rem;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:1rem;letter-spacing:1px;text-transform:uppercase;text-decoration:none;transition:all .2s}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.hero-right{display:flex;flex-direction:column;gap:1rem}
+.hero-stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.hero-stat{background:var(--surface);border:1px solid var(--border);padding:1.5rem;position:relative;overflow:hidden}
+.hero-stat::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:var(--grad)}
+.stat-n{font-family:'Barlow Condensed',sans-serif;font-size:2.5rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1}
+.stat-l{font-size:0.78rem;color:var(--muted);margin-top:4px;letter-spacing:0.5px;text-transform:uppercase}
+.hero-export{background:var(--surface);border:1px solid var(--border);padding:1.2rem 1.5rem;display:flex;align-items:center;gap:1rem}
+.export-label{font-size:0.72rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
+.export-flags{display:flex;gap:8px;flex-wrap:wrap}
+.flag-tag{background:var(--surface2);border:1px solid var(--border);padding:4px 10px;font-size:0.78rem;color:var(--text);font-weight:500}
+@media(max-width:768px){.hero{grid-template-columns:1fr;padding-top:6rem}.hero::before{display:none}}
+
+/* MARQUEE */
+.marquee-wrap{border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;padding:1rem 0;background:var(--surface)}
+.marquee-track{display:flex;gap:3rem;animation:scroll 25s linear infinite;width:max-content}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.marquee-item{font-family:'Barlow Condensed',sans-serif;font-size:0.85rem;font-weight:600;letter-spacing:3px;color:var(--muted);text-transform:uppercase;white-space:nowrap;display:flex;align-items:center;gap:1rem}
+.marquee-item::after{content:'◆';color:var(--accent);font-size:0.5rem}
+
+/* SECTIONS */
+section{padding:5rem 2rem}
+.section-inner{max-width:1200px;margin:0 auto}
+.section-label{font-family:'Barlow Condensed',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--accent);margin-bottom:0.75rem;display:flex;align-items:center;gap:10px}
+.section-label::before{content:'';width:24px;height:2px;background:var(--grad)}
+h2{font-family:'Barlow Condensed',sans-serif;font-size:clamp(2.2rem,4vw,3.5rem);font-weight:800;line-height:1;letter-spacing:-1px;text-transform:uppercase;margin-bottom:1rem}
+.section-sub{color:var(--muted);font-size:1rem;max-width:500px;margin-bottom:3rem;font-weight:300}
+
+/* PRODUCTS */
+.products-section{}
+.products-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:var(--border)}
+.product-card{background:var(--card);padding:2rem;position:relative;overflow:hidden;transition:all .25s;cursor:pointer}
+.product-card::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--grad);transition:width .3s}
+.product-card:hover::after{width:100%}
+.product-card:hover{background:var(--surface2);transform:translateY(-2px)}
+.product-icon{font-size:2.5rem;margin-bottom:1rem;display:block}
+.product-card h3{font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:0.6rem}
+.product-card p{color:var(--muted);font-size:0.88rem;font-weight:300;line-height:1.6}
+.product-tag{display:inline-block;margin-top:1rem;font-size:0.72rem;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:1px;text-transform:uppercase;font-weight:600}
+
+/* WHY */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);margin-top:3rem}
+.why-item{background:var(--surface);padding:2rem;display:flex;gap:1.2rem}
+.why-num{font-family:'Barlow Condensed',sans-serif;font-size:3rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;opacity:0.3;line-height:1;min-width:50px}
+.why-item h4{font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:0.4rem}
+.why-item p{color:var(--muted);font-size:0.88rem;font-weight:300}
+@media(max-width:600px){.why-grid{grid-template-columns:1fr}}
+
+/* INDUSTRIES */
+.industries-section{background:var(--bg)}
+.industries-grid{display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:2rem}
+.industry-tag{border:1px solid var(--border);padding:0.6rem 1.2rem;font-size:0.82rem;color:var(--muted);font-weight:500;letter-spacing:0.5px;transition:all .2s}
+.industry-tag:hover{border-color:var(--accent);background:rgba(255,107,0,0.05);color:var(--accent)}
+
+/* EXPORT */
+.export-section{background:var(--surface)}
+.export-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--border);margin-top:2rem}
+.export-country{background:var(--card);padding:1.5rem;text-align:center}
+.country-flag{font-size:2rem;display:block;margin-bottom:0.5rem}
+.country-name{font-family:'Barlow Condensed',sans-serif;font-size:1rem;font-weight:600;text-transform:uppercase;letter-spacing:1px}
+
+/* CONTACT */
+.contact-section{background:var(--bg)}
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+@media(max-width:768px){.contact-wrap{grid-template-columns:1fr}}
+.contact-info{display:flex;flex-direction:column;gap:1.2rem;margin-top:2rem}
+.contact-row{display:flex;align-items:flex-start;gap:1rem;padding:1.2rem;background:var(--surface);border:1px solid var(--border)}
+.contact-icon{color:var(--accent);font-size:1.2rem;margin-top:2px}
+.contact-label{font-size:0.72rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-bottom:3px}
+.contact-val{font-size:0.95rem;color:var(--text);font-weight:500}
+.contact-val a{color:var(--text);text-decoration:none}
+form{display:flex;flex-direction:column;gap:1rem}
+input,textarea,select{background:var(--surface);border:1px solid var(--border);padding:0.9rem 1rem;color:var(--text);font-family:'Barlow',sans-serif;font-size:0.95rem;width:100%;outline:none;transition:border-color .2s}
+input:focus,textarea:focus,select:focus{border-color:var(--accent)}
+input::placeholder,textarea::placeholder{color:var(--muted)}
+textarea{height:120px;resize:none}
+select option{background:var(--surface);color:var(--text)}
+.submit-btn{background:var(--grad);color:#fff;border:none;padding:1rem;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.1rem;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:opacity .2s;box-shadow:0 6px 20px rgba(255,107,0,0.3)}
+.submit-btn:hover{opacity:0.88}
+.form-success{display:none;text-align:center;padding:1rem;background:rgba(255,107,0,0.08);border:1px solid rgba(255,107,0,0.3);color:var(--accent);font-size:0.9rem;margin-top:0.5rem}
+
+/* WHATSAPP BUTTON */
+.whatsapp-btn{position:fixed;bottom:2rem;right:2rem;z-index:200;background:#25D366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,0.4);transition:transform .2s}
+.whatsapp-btn:hover{transform:scale(1.1)}
+
+/* FOOTER */
+footer{background:var(--surface);border-top:1px solid var(--border);padding:2rem;text-align:center}
+.footer-logo{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:1.2rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:0.5rem}
+.footer-logo span{color:var(--accent)}
+footer p{font-size:0.82rem;color:var(--muted)}
+
+/* ANIMATIONS */
+.fade-up{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+<div style="position:fixed;top:-200px;right:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(255,107,0,0.06) 0%,transparent 70%);pointer-events:none;z-index:0"></div>
+<div style="position:fixed;bottom:-200px;left:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(255,154,60,0.05) 0%,transparent 70%);pointer-events:none;z-index:0"></div>
+
+<nav>
+  <div class="logo">
+    <div class="logo-mark">STI</div>
+    <div class="logo-text">
+      Sheetla Techno
+      <span>Industries — Est. 2012</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#products">Products</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#industries">Industries</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Get Quote</a>
+</nav>
+
+<section style="padding:0">
+  <div class="hero">
+    <div class="hero-left">
+      <div class="hero-badge">Gurugram, India · Since 2012</div>
+      <h1>Material<br>Handling<br><span class="accent">Built to Last</span></h1>
+      <p class="hero-sub">India's trusted manufacturer of industrial trolleys, hand pallet trucks, storage racks and warehouse equipment. Supplying to 500+ businesses across India, UAE, USA and UK.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Request a Quote →</a>
+        <a href="#products" class="btn-ghost">View Products</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-stat-grid">
+        <div class="hero-stat"><div class="stat-n">12+</div><div class="stat-l">Years in Business</div></div>
+        <div class="hero-stat"><div class="stat-n">500+</div><div class="stat-l">Happy Clients</div></div>
+        <div class="hero-stat"><div class="stat-n">50+</div><div class="stat-l">Product Types</div></div>
+        <div class="hero-stat"><div class="stat-n">8+</div><div class="stat-l">Countries Served</div></div>
+      </div>
+      <div class="hero-export">
+        <div>
+          <div class="export-label">Exporting to</div>
+          <div class="export-flags">
+            <span class="flag-tag">🇮🇳 India</span>
+            <span class="flag-tag">🇦🇪 UAE</span>
+            <span class="flag-tag">🇺🇸 USA</span>
+            <span class="flag-tag">🇬🇧 UK</span>
+            <span class="flag-tag">🇸🇦 Saudi Arabia</span>
+            <span class="flag-tag">🇶🇦 Qatar</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">Platform Trolley</span>
+    <span class="marquee-item">Hand Pallet Truck</span>
+    <span class="marquee-item">Storage Racks</span>
+    <span class="marquee-item">Cage Trolley</span>
+    <span class="marquee-item">Packing Tables</span>
+    <span class="marquee-item">SS Equipment</span>
+    <span class="marquee-item">Order Picking Carts</span>
+    <span class="marquee-item">Heavy Duty Racks</span>
+    <span class="marquee-item">Electric Trolleys</span>
+    <span class="marquee-item">Metal Pallets</span>
+    <span class="marquee-item">Platform Trolley</span>
+    <span class="marquee-item">Hand Pallet Truck</span>
+    <span class="marquee-item">Storage Racks</span>
+    <span class="marquee-item">Cage Trolley</span>
+    <span class="marquee-item">Packing Tables</span>
+    <span class="marquee-item">SS Equipment</span>
+    <span class="marquee-item">Order Picking Carts</span>
+    <span class="marquee-item">Heavy Duty Racks</span>
+    <span class="marquee-item">Electric Trolleys</span>
+    <span class="marquee-item">Metal Pallets</span>
+  </div>
+</div>
+
+<section id="products" class="products-section" style="background:var(--surface)">
+  <div class="section-inner">
+    <div class="section-label fade-up">Our Products</div>
+    <h2 class="fade-up">What We Manufacture</h2>
+    <p class="section-sub fade-up">Heavy duty, durable, and cost-effective solutions for warehouses, factories and logistics operations.</p>
+    <div class="products-grid">
+      <div class="product-card fade-up">
+        <span class="product-icon">🏭</span>
+        <h3>Platform Trolleys</h3>
+        <p>Heavy duty platform trolleys for warehouses, factories and logistics. Custom sizes available up to 2000kg capacity.</p>
+        <span class="product-tag">View Range →</span>
+      </div>
+      <div class="product-card fade-up">
+        <span class="product-icon">🔧</span>
+        <h3>Hand Pallet Trucks</h3>
+        <p>Manual and electric hand pallet trucks for efficient material movement. Durable hydraulic system with long service life.</p>
+        <span class="product-tag">View Range →</span>
+      </div>
+      <div class="product-card fade-up">
+        <span class="product-icon">📦</span>
+        <h3>Storage Racks</h3>
+        <p>Slotted angle racks, heavy duty industrial racks and warehouse storage systems built to last.</p>
+        <span class="product-tag">View Range →</span>
+      </div>
+      <div class="product-card fade-up">
+        <span class="product-icon">🛒</span>
+        <h3>Cage Trolleys</h3>
+        <p>Foldable and fixed cage trolleys for retail, warehouse and e-commerce order picking operations.</p>
+        <span class="product-tag">View Range →</span>
+      </div>
+      <div class="product-card fade-up">
+        <span class="product-icon">⚙️</span>
+        <h3>Packing & Work Tables</h3>
+        <p>Sturdy workstation tables, packing tables and inspection tables for factory and warehouse use.</p>
+        <span class="product-tag">View Range →</span>
+      </div>
+      <div class="product-card fade-up">
+        <span class="product-icon">⚡</span>
+        <h3>Electric Trolleys</h3>
+        <p>Battery powered electric picking trolleys and stackers for high volume warehouse operations.</p>
+        <span class="product-tag">View Range →</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" style="background:var(--bg)">
+  <div class="section-inner">
+    <div class="section-label fade-up">Why Choose STI</div>
+    <h2 class="fade-up">Built on Trust,<br>Delivered on Time</h2>
+    <div class="why-grid">
+      <div class="why-item fade-up"><div class="why-num">01</div><div><h4>12+ Years Experience</h4><p>Established in 2012, we have built a reputation for quality and reliability across 500+ clients in India and abroad.</p></div></div>
+      <div class="why-item fade-up"><div class="why-num">02</div><div><h4>Custom Manufacturing</h4><p>Every product can be customised to your exact specifications. We design to your requirements, not the other way around.</p></div></div>
+      <div class="why-item fade-up"><div class="why-num">03</div><div><h4>Export Quality Standards</h4><p>Our products meet international quality standards, trusted by buyers in UAE, Saudi Arabia, UK and USA.</p></div></div>
+      <div class="why-item fade-up"><div class="why-num">04</div><div><h4>Fast Delivery Pan India</h4><p>We supply to Delhi, Mumbai, Bengaluru, Chennai, Pune, Guwahati, Kolkata and all major cities across India.</p></div></div>
+      <div class="why-item fade-up"><div class="why-num">05</div><div><h4>Competitive Pricing</h4><p>Direct from manufacturer pricing with no middlemen. Best value for heavy duty industrial equipment in the market.</p></div></div>
+      <div class="why-item fade-up"><div class="why-num">06</div><div><h4>After Sales Support</h4><p>Our team stays with you after delivery for installation guidance, spare parts and any support you need.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="industries" class="industries-section">
+  <div class="section-inner">
+    <div class="section-label fade-up">Industries We Serve</div>
+    <h2 class="fade-up">Trusted Across Every Sector</h2>
+    <p class="section-sub fade-up">Our equipment is used by leading companies across a wide range of industries.</p>
+    <div class="industries-grid fade-up">
+      <div class="industry-tag">🏭 Manufacturing & Production</div>
+      <div class="industry-tag">📦 Warehousing & Logistics</div>
+      <div class="industry-tag">🛒 E-Commerce Fulfilment</div>
+      <div class="industry-tag">🚗 Automotive Industry</div>
+      <div class="industry-tag">💊 Pharmaceuticals</div>
+      <div class="industry-tag">🏥 Hospitals & Healthcare</div>
+      <div class="industry-tag">🛍 Retail & Supermarkets</div>
+      <div class="industry-tag">🍔 Food & Beverage</div>
+      <div class="industry-tag">🔌 Electronics</div>
+      <div class="industry-tag">🏗 Construction</div>
+      <div class="industry-tag">🧪 Chemical Industry</div>
+      <div class="industry-tag">✈ Aviation & Aerospace</div>
+    </div>
+  </div>
+</section>
+
+<section class="export-section" >
+  <div class="section-inner">
+    <div class="section-label fade-up">Global Reach</div>
+    <h2 class="fade-up">Exporting to 8+ Countries</h2>
+    <p class="section-sub fade-up">STI Brand equipment is trusted by businesses across the world.</p>
+    <div class="export-grid">
+      <div class="export-country fade-up"><span class="country-flag">🇮🇳</span><div class="country-name">India</div></div>
+      <div class="export-country fade-up"><span class="country-flag">🇦🇪</span><div class="country-name">UAE</div></div>
+      <div class="export-country fade-up"><span class="country-flag">🇸🇦</span><div class="country-name">Saudi Arabia</div></div>
+      <div class="export-country fade-up"><span class="country-flag">🇶🇦</span><div class="country-name">Qatar</div></div>
+      <div class="export-country fade-up"><span class="country-flag">🇺🇸</span><div class="country-name">USA</div></div>
+      <div class="export-country fade-up"><span class="country-flag">🇬🇧</span><div class="country-name">UK</div></div>
+      <div class="export-country fade-up"><span class="country-flag">🇰🇼</span><div class="country-name">Kuwait</div></div>
+      <div class="export-country fade-up"><span class="country-flag">🇧🇭</span><div class="country-name">Bahrain</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="section-inner">
+    <div class="contact-wrap">
+      <div>
+        <div class="section-label fade-up">Get In Touch</div>
+        <h2 class="fade-up">Request a Quote</h2>
+        <p class="section-sub fade-up">Tell us what you need and our team will get back to you within 24 hours with pricing and availability.</p>
+        <div class="contact-info">
+          <div class="contact-row fade-up">
+            <div class="contact-icon">📍</div>
+            <div><div class="contact-label">Address</div><div class="contact-val">Plot No. 166G, Sector 7, Gurugram, Haryana 122050</div></div>
+          </div>
+          <div class="contact-row fade-up">
+            <div class="contact-icon">📞</div>
+            <div><div class="contact-label">Phone / WhatsApp</div><div class="contact-val"><a href="tel:+918826783636">+91 88267 83636</a> · <a href="tel:+919643313704">+91 96433 13704</a></div></div>
+          </div>
+          <div class="contact-row fade-up">
+            <div class="contact-icon">✉️</div>
+            <div><div class="contact-label">Email</div><div class="contact-val"><a href="mailto:rakesh.verma@sheetlatechno.com">rakesh.verma@sheetlatechno.com</a></div></div>
+          </div>
+          <div class="contact-row fade-up">
+            <div class="contact-icon">🕐</div>
+            <div><div class="contact-label">Working Hours</div><div class="contact-val">Mon – Sat: 9:00 AM – 6:00 PM IST</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up">
+        <form id="quote-form">
+          <input type="text" placeholder="Your Name *" required>
+          <input type="text" placeholder="Company Name *" required>
+          <input type="tel" placeholder="Phone / WhatsApp *" required>
+          <input type="email" placeholder="Email Address *" required>
+          <select>
+            <option value="" disabled selected>Select Product Category</option>
+            <option>Platform Trolley</option>
+            <option>Hand Pallet Truck</option>
+            <option>Storage Racks</option>
+            <option>Cage Trolley</option>
+            <option>Packing / Work Tables</option>
+            <option>Electric Trolleys</option>
+            <option>Stainless Steel Equipment</option>
+            <option>Custom / Other</option>
+          </select>
+          <textarea placeholder="Describe your requirement — quantity, size, capacity, any special needs..."></textarea>
+          <button type="submit" class="submit-btn" id="sbtn">Send Quote Request →</button>
+          <div id="form-success" class="form-success">Thank you! Our team will contact you within 24 hours.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo" style="color:var(--text)">Sheetla <span>Techno</span> Industries</div>
+  <p>STI Brand · Gurugram, Haryana, India · Est. 2012 · © 2026 All Rights Reserved</p>
+</footer>
+
+<a href="https://wa.me/918826783636?text=Hi%20Rakesh%20ji%2C%20I%20would%20like%20to%20get%20a%20quote%20for%20your%20products." class="whatsapp-btn" target="_blank" title="Chat on WhatsApp">💬</a>
+
+<script>
+document.getElementById('quote-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  const btn=document.getElementById('sbtn');
+  btn.textContent='Sending...';
+  btn.disabled=true;
+  setTimeout(()=>{
+    document.getElementById('form-success').style.display='block';
+    btn.textContent='Sent!';
+    this.reset();
+  },1200);
+});
+
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
+},{threshold:0.08});
+document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
